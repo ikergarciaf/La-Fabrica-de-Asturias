@@ -524,11 +524,11 @@ export default function App() {
             className="relative"
           >
              <div className="absolute -inset-4 border border-brand-primary/20 rounded-[3rem] -z-10" />
-             <div className="rounded-[3rem] overflow-hidden aspect-[4/5] relative">
+             <div className="rounded-[3rem] overflow-hidden aspect-[16/10] relative">
                 <img 
-                  src="/img/foodtruck.jpeg" 
+                  src="/img/nuestra-historia.jpg" 
                   alt="Food Truck de La Fábrica de Asturias" 
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-cover object-center"
                   referrerPolicy="no-referrer"
                 />
              </div>

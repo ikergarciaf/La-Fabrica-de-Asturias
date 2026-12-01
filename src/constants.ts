@@ -75,29 +75,29 @@ export const MENU_ITEMS = [
   },
   {
     id: 'c6',
-    name: 'Bocadillo de cachopo',
-    description: 'Solomillo ibérico, relleno de jamón ibérico y queso gamoneo.',
-    category: 'Bocadillos',
-    image: '/img/bocadillo_cachopo.jpeg',
+    name: 'Brioche de cachopo',
+    description: 'Cachopo de ternera relleno de jamón, queso y pimiento de piquillo, con salsa cabrales, queso de Pría y cebolla confitada.',
+    category: 'Brioches',
+    image: '/img/brioche_cachopo.jpg',
     imagePosition: 'center',
     price: '12.50€',
-    tags: ['Especial', 'Ibérico'],
+    tags: ['Especial', 'Astur'],
     badges: [],
     allergens: ['Gluten', 'Lácteos'],
-    longDescription: 'Solomillo ibérico empanado estilo cachopo, relleno de jamón ibérico y queso gamoneo. Contiene gluten y lactosa.'
+    longDescription: 'Un brioche tierno con cachopo de ternera relleno de jamón, queso y pimiento de piquillo. Lo acompañamos con salsa de cabrales intensa y cremosa, queso de Pría de toque ligeramente ahumado y cebolla confitada dulce. Contiene gluten y lactosa.'
   },
   {
     id: 'c7',
-    name: 'Bocadillo de chorizo a la sidra',
-    description: 'Chorizo asturiano cocido con sidra asturiana.',
-    category: 'Bocadillos',
-    image: '/img/bocadillo_chorizo_sidra.jpg',
+    name: 'Brioche de chorizo a la sidra',
+    description: 'Chorizo asturiano cocinado con sidra, servido en pan brioche con cebolla confitada.',
+    category: 'Brioches',
+    image: '/img/brioche_chorizo_sidra.jpg',
     imagePosition: 'center',
     price: '6.50€',
-    tags: ['Clásico'],
+    tags: ['Clásico', 'Astur'],
     badges: [],
     allergens: ['Gluten'],
-    longDescription: 'Chorizo asturiano cocido con sidra de la tierra, servido en pan artesanal. Contiene gluten.'
+    longDescription: 'Chorizo asturiano cocinado con sidra y servido en un brioche tierno con cebolla confitada, dulce y llena de sabor. Contiene gluten.'
   },
   {
     id: 'c8',
@@ -118,61 +118,61 @@ export const TESTIMONIALS = [
   {
     id: 1,
     name: 'Pelayo G.',
-    text: '"El Cachopo Burger debería ser patrimonio de la humanidad. Imprescindible si visitas la foodtruck."',
+    text: '"Probé La Bestia Asturiana y me sorprendió el equilibrio del cabrales con la carne y la cebolla caramelizada. Una hamburguesa muy completa."',
     rating: 5
   },
   {
     id: 2,
     name: 'Covadonga S.',
-    text: '"La salsa de sidra BBQ es de otro planeta. Calidad top en formato street food."',
+    text: '"Pedí la doble smash de la Serie Oro y la carne estaba muy jugosa. El pan aguantaba perfecto y el sabor del queso era espectacular."',
     rating: 5
   },
   {
     id: 3,
     name: 'Lucas M.',
-    text: '"Atención de 10 y la comida sale volando. La burger de Gamonéu tiene un sabor potentísimo."',
+    text: '"La Premier League está muy lograda: carne asturiana, queso ahumado y ese toque crujiente hacen que vuelva a pedirla cada vez."',
     rating: 5
   },
   {
     id: 4,
     name: 'Marta R.',
-    text: '"Las croquetas de compango son pura magia. Hacía tiempo que no probaba algo tan auténtico."',
+    text: '"Las patatas al cabrales están para no dejar ni una. La salsa tiene sabor intenso pero no tapa el resto del plato."',
     rating: 5
   },
   {
     id: 5,
     name: 'Xuan P.',
-    text: '"Un trocito de mi tierra en Madrid. La carne es espectacular, se nota que es ternera asturiana."',
+    text: '"La Rompedietas cumple lo que promete: huevo, patatas, queso ahumado y carne jugosa. Da gusto encontrar algo así de trabajado."',
     rating: 5
   },
   {
     id: 6,
     name: 'Elena F.',
-    text: '"Ideal para eventos. Los contratamos para nuestra boda y los invitados quedaron alucinados."',
+    text: '"Contratamos la foodtruck para una celebración familiar y todo fue muy fácil desde el principio. La gente repitió y el servicio fue estupendo."',
     rating: 5
   },
   {
     id: 7,
     name: 'Rodrigo L.',
-    text: '"La tarta de queso Afuega\'l Pitu es obligatoria. El final perfecto para una comida industrial."',
+    text: '"Hice la prueba con La Salvaje Asturiana y me quedé con las ganas de otra. El cabrales y la cebolla confitada casan genial."',
     rating: 5
   },
   {
     id: 8,
     name: 'Sira B.',
-    text: '"Crujiente por fuera y jugosa por dentro. La técnica del cachopo en burger es un acierto total."',
+    text: '"El brioche de cachopo me encantó; el cabrales y la cebolla confitada le van genial al relleno. Es contundente, pero se disfruta hasta el último bocado."',
     rating: 5
   },
   {
     id: 9,
     name: 'Mateo V.',
-    text: '"Buen rollo, buena música y comida de locos. Planazo de domingo en Móstoles."',
+    text: '"Pedí el brioche de chorizo a la sidra y estaba buenísimo. La cebolla confitada le da un punto dulce que queda genial con el chorizo."',
     rating: 5
   },
   {
     id: 10,
     name: 'Inés D.',
-    text: '"Cada vez que los veo aparcados, paro. No hay fallo con ninguna de sus burgers."',
+    text: '"Para comer algo sencillo elegimos La Guaje y estaba perfecta: carne, queso y punto de cocción. Sin florituras, pero muy rica."',
     rating: 5
   }
 ];
