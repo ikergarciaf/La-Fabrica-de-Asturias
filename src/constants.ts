@@ -117,61 +117,61 @@ export const MENU_ITEMS = [
 export const TESTIMONIALS = [
   {
     id: 1,
-    name: 'Pelayo G.',
+    name: 'Carlos M.',
     text: '"Probé La Bestia Asturiana y me sorprendió el equilibrio del cabrales con la carne y la cebolla caramelizada. Una hamburguesa muy completa."',
     rating: 5
   },
   {
     id: 2,
-    name: 'Covadonga S.',
+    name: 'Laura G.',
     text: '"Pedí la doble smash de la Serie Oro y la carne estaba muy jugosa. El pan aguantaba perfecto y el sabor del queso era espectacular."',
     rating: 5
   },
   {
     id: 3,
-    name: 'Lucas M.',
+    name: 'Javier R.',
     text: '"La Premier League está muy lograda: carne asturiana, queso ahumado y ese toque crujiente hacen que vuelva a pedirla cada vez."',
     rating: 5
   },
   {
     id: 4,
-    name: 'Marta R.',
+    name: 'Marta S.',
     text: '"Las patatas al cabrales están para no dejar ni una. La salsa tiene sabor intenso pero no tapa el resto del plato."',
     rating: 5
   },
   {
     id: 5,
-    name: 'Xuan P.',
+    name: 'David P.',
     text: '"La Rompedietas cumple lo que promete: huevo, patatas, queso ahumado y carne jugosa. Da gusto encontrar algo así de trabajado."',
     rating: 5
   },
   {
     id: 6,
-    name: 'Elena F.',
+    name: 'Ana F.',
     text: '"Contratamos la foodtruck para una celebración familiar y todo fue muy fácil desde el principio. La gente repitió y el servicio fue estupendo."',
     rating: 5
   },
   {
     id: 7,
-    name: 'Rodrigo L.',
+    name: 'Pablo L.',
     text: '"Hice la prueba con La Salvaje Asturiana y me quedé con las ganas de otra. El cabrales y la cebolla confitada casan genial."',
     rating: 5
   },
   {
     id: 8,
-    name: 'Sira B.',
+    name: 'Sara B.',
     text: '"El brioche de cachopo me encantó; el cabrales y la cebolla confitada le van genial al relleno. Es contundente, pero se disfruta hasta el último bocado."',
     rating: 5
   },
   {
     id: 9,
-    name: 'Mateo V.',
+    name: 'Miguel T.',
     text: '"Pedí el brioche de chorizo a la sidra y estaba buenísimo. La cebolla confitada le da un punto dulce que queda genial con el chorizo."',
     rating: 5
   },
   {
     id: 10,
-    name: 'Inés D.',
+    name: 'Elena C.',
     text: '"Para comer algo sencillo elegimos La Guaje y estaba perfecta: carne, queso y punto de cocción. Sin florituras, pero muy rica."',
     rating: 5
   }
