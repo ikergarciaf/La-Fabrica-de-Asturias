@@ -510,40 +510,43 @@ export default function App() {
       </section>
 
       {/* About Section */}
-      <section id="nosotros" className="py-32 bg-zinc-950 overflow-hidden relative scroll-mt-20">
+      <section id="nosotros" className="relative overflow-hidden bg-gradient-to-b from-zinc-950 via-zinc-950 to-brand-dark py-24 md:py-32 scroll-mt-20">
         {/* Decorative elements */}
-        <div className="absolute -top-24 -left-24 w-96 h-96 bg-brand-primary/5 blur-[120px] rounded-full" />
-        <div className="absolute -bottom-24 -right-24 w-96 h-96 bg-brand-accent/5 blur-[120px] rounded-full" />
+        <div className="absolute -top-24 -left-24 w-96 h-96 bg-brand-primary/10 blur-[140px] rounded-full pointer-events-none" />
+        <div className="absolute -bottom-24 -right-24 w-96 h-96 bg-brand-accent/5 blur-[140px] rounded-full pointer-events-none" />
 
-        <div className="container mx-auto px-6 grid md:grid-cols-2 items-center gap-16 lg:gap-24">
+        <div className="container mx-auto px-6 grid md:grid-cols-2 items-center gap-12 md:gap-16 lg:gap-24 relative">
           <motion.div 
             initial={{ opacity: 0, x: -50 }}
             whileInView={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8 }}
             viewport={{ once: true }}
-            className="relative"
+            className="relative pb-0 lg:pb-12"
           >
-             <div className="absolute -inset-4 border border-brand-primary/20 rounded-[3rem] -z-10" />
-             <div className="rounded-[3rem] overflow-hidden aspect-[16/10] relative">
+             <div className="absolute inset-x-3 inset-y-3 translate-x-4 translate-y-4 border border-brand-primary/30 rounded-[2rem] -z-10" />
+             <div className="rounded-[2rem] overflow-hidden aspect-[4/3] relative bg-zinc-900 shadow-2xl ring-1 ring-white/10">
                 <img 
                   src="/img/nuestra-historia.jpg" 
                   alt="Food Truck de La Fábrica de Asturias" 
                   className="w-full h-full object-cover object-center"
+                  loading="lazy"
                   referrerPolicy="no-referrer"
                 />
              </div>
              
              {/* Floating Testimonial Card */}
-             <div className="relative lg:absolute w-full max-w-sm mx-auto mt-12 lg:mt-0 lg:-bottom-10 lg:-right-10 z-10 group">
+             <div className="relative z-10 w-full max-w-sm ml-auto -mt-14 sm:-mt-16 mr-3 group">
                {/* Desktop Nav Arrows */}
                <button 
                  onClick={() => setCurrentTestimonial(prev => (prev - 1 + TESTIMONIALS.length) % TESTIMONIALS.length)}
+                 aria-label="Ver reseña anterior"
                  className="hidden lg:flex absolute top-1/2 -left-6 lg:-left-12 -translate-y-1/2 w-10 h-10 bg-zinc-900 border border-white/10 rounded-full items-center justify-center text-white opacity-0 group-hover:opacity-100 transition-opacity hover:bg-brand-primary hover:text-brand-dark z-20 shadow-xl"
                >
                  <ArrowRight className="rotate-180" size={18} />
                </button>
                <button 
                  onClick={() => setCurrentTestimonial(prev => (prev + 1) % TESTIMONIALS.length)}
+                 aria-label="Ver siguiente reseña"
                  className="hidden lg:flex absolute top-1/2 -right-6 lg:-right-12 -translate-y-1/2 w-10 h-10 bg-zinc-900 border border-white/10 rounded-full items-center justify-center text-white opacity-0 group-hover:opacity-100 transition-opacity hover:bg-brand-primary hover:text-brand-dark z-20 shadow-xl"
                >
                  <ArrowRight size={18} />
@@ -566,31 +569,37 @@ export default function App() {
                          setCurrentTestimonial((prev) => (prev - 1 + TESTIMONIALS.length) % TESTIMONIALS.length);
                        }
                      }}
-                     className="glass-card bg-zinc-950 p-8 rounded-3xl border border-white/10 shadow-2xl w-full cursor-grab active:cursor-grabbing"
+                     className="glass-card bg-zinc-950/95 p-6 sm:p-7 rounded-3xl border border-white/10 shadow-2xl w-full cursor-grab active:cursor-grabbing"
                    >
-                    <div className="flex gap-1 text-brand-primary mb-4">
-                      {[...Array(TESTIMONIALS[currentTestimonial].rating)].map((_, s) => (
-                        <Star key={s} size={16} fill="currentColor" />
-                      ))}
+                    <div className="flex items-center justify-between mb-4">
+                      <div className="flex gap-1 text-brand-primary">
+                        {[...Array(TESTIMONIALS[currentTestimonial].rating)].map((_, s) => (
+                          <Star key={s} size={16} fill="currentColor" />
+                        ))}
+                      </div>
+                      <span className="font-serif text-5xl leading-none text-brand-primary/30" aria-hidden="true">“</span>
                     </div>
-                    <p className="text-sm italic text-zinc-300 mb-4 leading-relaxed">
+                    <p className="text-sm sm:text-[15px] italic text-zinc-200 mb-5 leading-relaxed">
                       {TESTIMONIALS[currentTestimonial].text}
                     </p>
                     <div className="flex items-center gap-3">
-                       <div className="w-8 h-8 rounded-full bg-brand-primary/20 border border-brand-primary/30 flex items-center justify-center text-[10px] font-bold text-brand-primary">
+                       <div className="w-9 h-9 rounded-full bg-brand-primary/15 border border-brand-primary/30 flex items-center justify-center text-xs font-bold text-brand-primary">
                           {TESTIMONIALS[currentTestimonial].name[0]}
                        </div>
-                       <span className="text-[10px] font-bold uppercase tracking-widest text-brand-primary">
-                         {TESTIMONIALS[currentTestimonial].name}
-                       </span>
+                       <div className="flex flex-col gap-0.5">
+                         <span className="text-xs font-bold text-white">{TESTIMONIALS[currentTestimonial].name}</span>
+                         <span className="text-[9px] uppercase tracking-[0.2em] text-zinc-500">Cliente</span>
+                       </div>
                     </div>
                     
                     {/* Tiny Page Indicator */}
-                    <div className="mt-4 flex gap-2 justify-center">
+                    <div className="mt-5 flex gap-2 justify-center">
                        {TESTIMONIALS.map((_, idx) => (
                          <button 
                            key={idx}
                            onClick={() => setCurrentTestimonial(idx)}
+                           aria-label={`Ver reseña ${idx + 1}`}
+                           aria-current={currentTestimonial === idx ? 'true' : undefined}
                            className={`h-1.5 rounded-full transition-all ${
                              currentTestimonial === idx ? 'w-4 bg-brand-primary' : 'w-1.5 bg-white/20 hover:bg-white/40'
                            }`}
@@ -609,9 +618,12 @@ export default function App() {
             transition={{ duration: 0.8 }}
             viewport={{ once: true }}
           >
-            <span className="font-display text-brand-primary text-xl md:text-2xl uppercase tracking-[0.2em] mb-4 block">Nuestra Historia</span>
-            <h2 className="font-display text-5xl sm:text-6xl md:text-7xl uppercase mb-8 leading-none">FORJANDO<br/>SABORES</h2>
-            <div className="space-y-6 text-zinc-400 font-light leading-relaxed text-lg">
+            <span className="inline-flex items-center gap-3 font-display text-brand-primary text-base md:text-lg uppercase tracking-[0.25em] mb-5">
+              <span className="h-px w-8 bg-brand-primary" />
+              Nuestra historia
+            </span>
+            <h2 className="font-display text-5xl sm:text-6xl md:text-7xl uppercase mb-8 leading-[0.95]">FORJANDO<br/><span className="text-brand-primary">SABORES</span></h2>
+            <div className="space-y-5 text-zinc-300/80 font-light leading-relaxed text-base md:text-lg">
               <p>
                 En <span className="text-white font-medium italic">La Fábrica de Asturias</span>, no solo cocinamos hamburguesas; forjamos experiencias. Nacimos de la pasión por la gastronomía asturiana y el deseo de llevarla a cada rincón sobre cuatro ruedas.
               </p>
@@ -622,18 +634,18 @@ export default function App() {
                 Desde nuestros inicios en Gijón, hemos recorrido festivales y eventos por toda la península, siempre con la sidra fría y la plancha a punto.
               </p>
             </div>
-            <div className="mt-12 flex flex-wrap gap-8">
-               <div className="flex flex-col gap-1">
-                  <span className="font-display text-4xl text-white tracking-widest">2021</span>
-                  <span className="text-[10px] uppercase font-bold tracking-[0.3em] text-zinc-500">Fundación</span>
+            <div className="mt-10 grid grid-cols-3 gap-3 sm:gap-4">
+               <div className="rounded-2xl border border-white/10 bg-white/[0.03] px-3 py-4 sm:px-5 sm:py-5">
+                  <span className="font-display text-3xl sm:text-4xl text-white tracking-wider">2021</span>
+                  <span className="mt-1 block text-[9px] sm:text-[10px] uppercase font-bold tracking-[0.15em] leading-tight text-zinc-500">Fundación</span>
                </div>
-               <div className="flex flex-col gap-1">
-                  <span className="font-display text-4xl text-white tracking-widest">+50</span>
-                  <span className="text-[10px] uppercase font-bold tracking-[0.3em] text-zinc-500">Festivales</span>
+               <div className="rounded-2xl border border-white/10 bg-white/[0.03] px-3 py-4 sm:px-5 sm:py-5">
+                  <span className="font-display text-3xl sm:text-4xl text-white tracking-wider">+50</span>
+                  <span className="mt-1 block text-[9px] sm:text-[10px] uppercase font-bold tracking-[0.15em] leading-tight text-zinc-500">Festivales</span>
                </div>
-               <div className="flex flex-col gap-1">
-                  <span className="font-display text-4xl text-white tracking-widest">100k</span>
-                  <span className="text-[10px] uppercase font-bold tracking-[0.3em] text-zinc-500">Hamburguesas</span>
+               <div className="rounded-2xl border border-white/10 bg-white/[0.03] px-3 py-4 sm:px-5 sm:py-5">
+                  <span className="font-display text-3xl sm:text-4xl text-white tracking-wider">100k</span>
+                  <span className="mt-1 block text-[9px] sm:text-[10px] uppercase font-bold tracking-[0.15em] leading-tight text-zinc-500">Hamburguesas</span>
                </div>
             </div>
           </motion.div>
